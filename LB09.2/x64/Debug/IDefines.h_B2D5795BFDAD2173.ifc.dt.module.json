@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\IDefines.obj",
+            "outputs": [
+                "x64\\Debug\\IDefines.h_B2D5795BFDAD2173.ifc.dt.module.json",
+                "x64\\Debug\\IDefines.h_B2D5795BFDAD2173.ifc.dt.d.json",
+                "x64\\Debug\\IDefines.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Project\\LB09.2.1\\LB09.2\\IDefines.h",
+                    "source-path": "c:\\project\\lb09.2.1\\lb09.2\\idefines.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

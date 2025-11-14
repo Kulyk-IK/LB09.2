@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\IVariables.obj",
+            "outputs": [
+                "x64\\Debug\\IVariables.h_17A6E9C1454E1C56.ifc.dt.module.json",
+                "x64\\Debug\\IVariables.h_17A6E9C1454E1C56.ifc.dt.d.json",
+                "x64\\Debug\\IVariables.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Project\\LB09.2.1\\LB09.2\\IVariables.h",
+                    "source-path": "c:\\project\\lb09.2.1\\lb09.2\\ivariables.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
