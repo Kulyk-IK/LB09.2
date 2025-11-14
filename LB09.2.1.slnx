@@ -4,5 +4,7 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="LB09.2.1.UnitTest/LB09.2.1.UnitTest.vcxproj" />
+  <Project Path="LB09.2.2.UnitTest/LB09.2.2.UnitTest.vcxproj" />
+  <Project Path="LB09.2.2/LB09.2.2.vcxproj" Id="3360e69a-ad7b-4007-ba53-0f8d038fcb9a" />
   <Project Path="LB09.2/LB09.2.vcxproj" Id="d9e38608-a790-45e0-b6d4-82ae83b0ae9d" />
 </Solution>
